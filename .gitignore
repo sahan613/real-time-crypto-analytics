@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Spark / Data
+data_lake/
+checkpoints/
+exports/
+
+# OS
+.DS_Store
